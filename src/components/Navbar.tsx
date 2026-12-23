@@ -2,9 +2,13 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { getWhatsAppUrl } from "@/lib/whatsapp";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
+  const pathname = usePathname();
+  const whatsappUrl = getWhatsAppUrl(pathname);
 
   return (
     <>
@@ -63,7 +67,7 @@ export default function Navbar() {
           {/* LADO DIREITO: BOTÃO DE SIMULAÇÃO */}
           <div className="hidden md:flex items-center gap-4">
             <a
-              href="https://wa.me/5511952835361?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20EG%20Cons%C3%B3rcios%20e%20gostaria%20de%20fazer%20uma%20simula%C3%A7%C3%A3o."
+              href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-3.5 px-7 py-3 text-sm uppercase tracking-wider font-black text-white bg-neutral-950 hover:bg-neutral-900 rounded-full shadow-lg shadow-neutral-950/20 hover:shadow-emerald-950/15 transition-all duration-300 transform hover:-translate-y-0.5 active:translate-y-0 border border-neutral-800 group"
@@ -154,7 +158,7 @@ export default function Navbar() {
           {/* BOTÃO CTA INFERIOR */}
           <div className="pt-6">
             <a
-              href="https://wa.me/5511952835361?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20EG%20Cons%C3%B3rcios%20e%20gostaria%20de%20fazer%20uma%20simula%C3%A7%C3%A3o."
+              href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setIsOpen(false)}

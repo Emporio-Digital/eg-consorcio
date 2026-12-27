@@ -30,7 +30,7 @@ export default function Footer() {
               />
               <div className="flex flex-col text-left">
                 <div className="text-lg font-black tracking-tight text-white leading-none">
-                  EG <span className="font-semibold text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-400">CONSÓRCIOS</span>
+                  <span className="font-semibold text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-400">CONSÓRCIOS</span>
                 </div>
                 <span className="text-[10px] font-bold tracking-widest uppercase text-neutral-400 mt-1 flex items-center gap-1.5">
                   <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />

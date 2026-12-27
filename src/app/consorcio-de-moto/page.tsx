@@ -204,6 +204,16 @@ export default function ConsorcioDeMotoPage() {
   const localCities = [
     { name: "São Paulo", uf: "SP", slug: "sao-paulo" },
     { name: "Tatuapé", uf: "SP", slug: "tatuape" },
+    { name: "Campinas", uf: "SP", slug: "campinas" },
+    { name: "Guarulhos", uf: "SP", slug: "guarulhos" },
+    { name: "Itaquera", uf: "SP", slug: "itaquera" },
+    { name: "Jardim Imperador", uf: "SP", slug: "jardim-imperador" },
+    { name: "Mogi das Cruzes", uf: "SP", slug: "mogi-das-cruzes" },
+    { name: "Mooca", uf: "SP", slug: "mooca" },
+    { name: "Osasco", uf: "SP", slug: "osasco" },
+    { name: "Penha", uf: "SP", slug: "penha" },
+    { name: "Teotônio Vilela", uf: "SP", slug: "teotonio-vilela" },
+    { name: "Vila Prudente", uf: "SP", slug: "vila-prudente" },
   ];
 
   return (

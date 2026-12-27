@@ -2,11 +2,15 @@ import type { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://egconsorcio.com.br";
-  const lastModified = new Date("2026-05-02T00:00:00.000Z");
+  const lastModified = new Date("2026-12-27T00:00:00.000Z");
+  const lastModifiedImoveis = new Date("2026-12-27T00:00:00.000Z");
+  const lastModifiedCarro = new Date("2026-12-27T00:00:00.000Z");
+  const lastModifiedMoto = new Date("2026-12-27T00:00:00.000Z");
+  const lastModifiedCaminhao = new Date("2026-12-27T00:00:00.000Z");
 
   return [
     // =========================================================================
-    // PÁGINA INICIAL
+    // PÁGINAS ESTÁTICAS PRINCIPAIS
     // =========================================================================
     {
       url: `${baseUrl}/`,
@@ -16,85 +20,157 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
 
     // =========================================================================
-    // HUBS NACIONAIS (4 MODALIDADES)
+    // PROJETO CONSÓRCIO DE IMÓVEIS (HUB & SEO LOCAL)
     // =========================================================================
+    // Hub Principal
     {
       url: `${baseUrl}/consorcio-de-imoveis/`,
-      lastModified,
+      lastModified: lastModifiedImoveis,
       changeFrequency: "weekly",
-      priority: 0.9,
+      priority: 0.95,
     },
-    {
-      url: `${baseUrl}/consorcio-de-carro/`,
-      lastModified,
-      changeFrequency: "weekly",
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/consorcio-de-moto/`,
-      lastModified,
-      changeFrequency: "weekly",
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/consorcio-de-caminhao/`,
-      lastModified,
-      changeFrequency: "weekly",
-      priority: 0.9,
-    },
-
-    // =========================================================================
-    // SEO LOCAL • SÃO PAULO (CAPITAL & GRANDE SP)
-    // =========================================================================
+    // Páginas de Cidades/Bairros
     {
       url: `${baseUrl}/consorcio-de-imoveis/sao-paulo/`,
-      lastModified,
+      lastModified: lastModifiedImoveis,
       changeFrequency: "monthly",
-      priority: 0.85,
+      priority: 0.8,
     },
     {
-      url: `${baseUrl}/consorcio-de-carro/sao-paulo/`,
-      lastModified,
+      url: `${baseUrl}/consorcio-de-imoveis/tatuape/`,
+      lastModified: lastModifiedImoveis,
       changeFrequency: "monthly",
-      priority: 0.85,
-    },
-    {
-      url: `${baseUrl}/consorcio-de-moto/sao-paulo/`,
-      lastModified,
-      changeFrequency: "monthly",
-      priority: 0.85,
-    },
-    {
-      url: `${baseUrl}/consorcio-de-caminhao/sao-paulo/`,
-      lastModified,
-      changeFrequency: "monthly",
-      priority: 0.85,
+      priority: 0.8,
     },
 
     // =========================================================================
-    // SEO LOCAL • TATUAPÉ (ZONA LESTE - SP)
+    // PROJETO CONSÓRCIO DE CARRO (HUB & SEO LOCAL)
     // =========================================================================
+    // Hub Principal
     {
-      url: `${baseUrl}/consorcio-de-imoveis/tatuape/`,
-      lastModified,
+      url: `${baseUrl}/consorcio-de-carro/`,
+      lastModified: lastModifiedCarro,
+      changeFrequency: "weekly",
+      priority: 0.95,
+    },
+    // Páginas de Cidades/Bairros
+    {
+      url: `${baseUrl}/consorcio-de-carro/sao-paulo/`,
+      lastModified: lastModifiedCarro,
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
       url: `${baseUrl}/consorcio-de-carro/tatuape/`,
-      lastModified,
+      lastModified: lastModifiedCarro,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+
+    // =========================================================================
+    // PROJETO CONSÓRCIO DE MOTO (HUB & SEO LOCAL)
+    // =========================================================================
+    // Hub Principal
+    {
+      url: `${baseUrl}/consorcio-de-moto/`,
+      lastModified: lastModifiedMoto,
+      changeFrequency: "weekly",
+      priority: 0.95,
+    },
+    // Páginas de Cidades/Bairros
+    {
+      url: `${baseUrl}/consorcio-de-moto/sao-paulo/`,
+      lastModified: lastModifiedMoto,
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
       url: `${baseUrl}/consorcio-de-moto/tatuape/`,
-      lastModified,
+      lastModified: lastModifiedMoto,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/consorcio-de-moto/campinas/`,
+      lastModified: lastModifiedMoto,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/consorcio-de-moto/guarulhos/`,
+      lastModified: lastModifiedMoto,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/consorcio-de-moto/mogi-das-cruzes/`,
+      lastModified: lastModifiedMoto,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/consorcio-de-moto/osasco/`,
+      lastModified: lastModifiedMoto,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/consorcio-de-moto/itaquera/`,
+      lastModified: lastModifiedMoto,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/consorcio-de-moto/jardim-imperador/`,
+      lastModified: lastModifiedMoto,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/consorcio-de-moto/mooca/`,
+      lastModified: lastModifiedMoto,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/consorcio-de-moto/penha/`,
+      lastModified: lastModifiedMoto,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/consorcio-de-moto/teotonio-vilela/`,
+      lastModified: lastModifiedMoto,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/consorcio-de-moto/vila-prudente/`,
+      lastModified: lastModifiedMoto,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+
+    // =========================================================================
+    // PROJETO CONSÓRCIO DE CAMINHÃO (HUB & SEO LOCAL)
+    // =========================================================================
+    // Hub Principal
+    {
+      url: `${baseUrl}/consorcio-de-caminhao/`,
+      lastModified: lastModifiedCaminhao,
+      changeFrequency: "weekly",
+      priority: 0.95,
+    },
+    // Páginas de Cidades/Bairros
+    {
+      url: `${baseUrl}/consorcio-de-caminhao/sao-paulo/`,
+      lastModified: lastModifiedCaminhao,
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
       url: `${baseUrl}/consorcio-de-caminhao/tatuape/`,
-      lastModified,
+      lastModified: lastModifiedCaminhao,
       changeFrequency: "monthly",
       priority: 0.8,
     },

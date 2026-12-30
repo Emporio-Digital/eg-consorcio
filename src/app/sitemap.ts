@@ -5,7 +5,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date("2026-12-27T00:00:00.000Z");
   const lastModifiedImoveis = new Date("2026-12-27T00:00:00.000Z");
   const lastModifiedCarro = new Date("2026-12-27T00:00:00.000Z");
-  const lastModifiedMoto = new Date("2026-12-27T00:00:00.000Z");
+  const lastModifiedMoto = new Date("2026-12-30T00:00:00.000Z");
   const lastModifiedCaminhao = new Date("2026-12-27T00:00:00.000Z");
 
   return [
@@ -146,6 +146,66 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/consorcio-de-moto/vila-prudente/`,
+      lastModified: lastModifiedMoto,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/consorcio-de-moto/santo-andre/`,
+      lastModified: lastModifiedMoto,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/consorcio-de-moto/sao-bernardo-do-campo/`,
+      lastModified: lastModifiedMoto,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/consorcio-de-moto/sao-caetano-do-sul/`,
+      lastModified: lastModifiedMoto,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/consorcio-de-moto/ipiranga/`,
+      lastModified: lastModifiedMoto,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/consorcio-de-moto/ribeirao-preto/`,
+      lastModified: lastModifiedMoto,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/consorcio-de-moto/capao-redondo/`,
+      lastModified: lastModifiedMoto,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/consorcio-de-moto/grajau/`,
+      lastModified: lastModifiedMoto,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/consorcio-de-moto/jardim-angela/`,
+      lastModified: lastModifiedMoto,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/consorcio-de-moto/cidade-tiradentes/`,
+      lastModified: lastModifiedMoto,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/consorcio-de-moto/guaianases/`,
       lastModified: lastModifiedMoto,
       changeFrequency: "monthly",
       priority: 0.8,

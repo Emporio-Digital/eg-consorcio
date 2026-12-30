@@ -214,6 +214,16 @@ export default function ConsorcioDeMotoPage() {
     { name: "Penha", uf: "SP", slug: "penha" },
     { name: "Teotônio Vilela", uf: "SP", slug: "teotonio-vilela" },
     { name: "Vila Prudente", uf: "SP", slug: "vila-prudente" },
+    { name: "Santo André", uf: "SP", slug: "santo-andre" },
+    { name: "São Bernardo do Campo", uf: "SP", slug: "sao-bernardo-do-campo" },
+    { name: "São Caetano do Sul", uf: "SP", slug: "sao-caetano-do-sul" },
+    { name: "Ipiranga", uf: "SP", slug: "ipiranga" },
+    { name: "Ribeirão Preto", uf: "SP", slug: "ribeirao-preto" },
+    { name: "Capão Redondo", uf: "SP", slug: "capao-redondo" },
+    { name: "Grajaú", uf: "SP", slug: "grajau" },
+    { name: "Jardim Ângela", uf: "SP", slug: "jardim-angela" },
+    { name: "Cidade Tiradentes", uf: "SP", slug: "cidade-tiradentes" },
+    { name: "Guaianases", uf: "SP", slug: "guaianases" },
   ];
 
   return (

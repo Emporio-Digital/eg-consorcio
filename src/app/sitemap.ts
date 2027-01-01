@@ -4,7 +4,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://egconsorcio.com.br";
   const lastModified = new Date("2026-12-27T00:00:00.000Z");
   const lastModifiedImoveis = new Date("2026-12-27T00:00:00.000Z");
-  const lastModifiedCarro = new Date("2026-12-27T00:00:00.000Z");
+  const lastModifiedCarro = new Date("2027-01-01T00:00:00.000Z");
   const lastModifiedMoto = new Date("2026-12-30T00:00:00.000Z");
   const lastModifiedCaminhao = new Date("2026-12-27T00:00:00.000Z");
 
@@ -62,6 +62,66 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/consorcio-de-carro/tatuape/`,
+      lastModified: lastModifiedCarro,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/consorcio-de-carro/campinas/`,
+      lastModified: lastModifiedCarro,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/consorcio-de-carro/guarulhos/`,
+      lastModified: lastModifiedCarro,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/consorcio-de-carro/mogi-das-cruzes/`,
+      lastModified: lastModifiedCarro,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/consorcio-de-carro/osasco/`,
+      lastModified: lastModifiedCarro,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/consorcio-de-carro/itaquera/`,
+      lastModified: lastModifiedCarro,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/consorcio-de-carro/jardim-imperador/`,
+      lastModified: lastModifiedCarro,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/consorcio-de-carro/mooca/`,
+      lastModified: lastModifiedCarro,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/consorcio-de-carro/penha/`,
+      lastModified: lastModifiedCarro,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/consorcio-de-carro/teotonio-vilela/`,
+      lastModified: lastModifiedCarro,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/consorcio-de-carro/vila-prudente/`,
       lastModified: lastModifiedCarro,
       changeFrequency: "monthly",
       priority: 0.8,
